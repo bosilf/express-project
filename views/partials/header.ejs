@@ -1,0 +1,9 @@
+<header>
+  <h1><%= title %></h1>
+  <nav>
+    <a class="btn <%= currentPage === 'home' ? 'active' : '' %>" href="/">Home</a>
+    <a class="btn <%= currentPage === 'shonen' ? 'active' : '' %>" href="/characters/shonen">Shonen Characters</a>
+    <a class="btn <%= currentPage === 'shojo' ? 'active' : '' %>" href="/characters/shojo">Shojo Characters</a>
+    <a class="btn <%= currentPage === 'about' ? 'active' : '' %>" href="/about">About</a>
+  </nav>
+</header>

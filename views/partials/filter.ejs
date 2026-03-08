@@ -1,0 +1,10 @@
+
+
+<div class="character__filtering <%= currentPage %>">
+    <a href="/characters/<%= type %>" class="<%= !selectedAnime ? 'active' : '' %>">All</a>
+    <% animeList.forEach(animeName => { %>
+        <a href="/characters/<%= type %>?anime=<%= animeName %>" class="<%= selectedAnime === animeName ? 'active' : '' %>">
+            <%= animeName %>
+        </a>
+    <% }) %>
+</div>

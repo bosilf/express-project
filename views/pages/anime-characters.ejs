@@ -1,0 +1,9 @@
+<div >
+    <% if (items) { %>
+        <%- include("../partials/filter") %>
+        <div class="character__container">        
+            <%- include("../partials/character-list") %>
+            <%- include("../partials/character-info") %>
+        </div>
+    <% } %>
+</div>

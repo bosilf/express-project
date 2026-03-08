@@ -1,0 +1,13 @@
+<% if (item) { %>
+    <hr>
+    <div class="char__chosen">
+        <button><a href="/characters/<%= type %>">close</a></button>
+        <img src="/images/<%= item.image %>" alt="" class="img__chosen">
+        <h2 class="char__name"><%= item.name %></h2>
+        <p><%= item.description %></p>
+        <p class="small">Abilities</p>
+        <p><%= item.abilities %></p>
+        <p class="small">Anime</p>
+        <p class="<%= item.anime %>"><%= item.anime %></p>
+    </div>
+<% } %>

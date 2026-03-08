@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.small {
+    font-size: 0.8em;
+    margin: 6px 0 0 0;
+}
+
+
+.btn {
+    background-color: #333;
+    border-radius: 6px;
+    border: none;
+    color: #fff;
+    text-transform: capitalize;
+    cursor: pointer;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+}
+.btn:hover {
+    background-color: #555;
+}
+
+body {
+    align-content: center;
+    align-items: center;
+    background-color: #ffdae9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    line-height: 1.6;
+    min-height: 100vh;
+    width: 100vw;
+}
+
+main {
+    align-items: center;
+    background-attachment: fixed;
+    background-image: url('../images/konoha.jpg');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    gap: 21px;
+    padding: 21px 15%;
+    width: 100%;
+}
+
+hr {
+    border: solid 5px #ffdae9;
+    width: 100%;
+}
+
+.padding {
+    padding: 10px 20px;
+}
+
+h1, h2 {
+    margin-bottom: 0px;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+h3 {
+    width: min-content;
+}
+p {
+    margin-bottom: 0px;
+}
+nav {
+    margin: 12px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style-type: "✔"; 
+    margin-bottom: 1rem;
+    margin-left: 2rem; 
+}
+
+
+
+.txt-left {
+    text-align: left;
+}
+
+
+
+.img {
+    height: 100px;
+    object-fit: cover;
+    width: 100px;
+}
+
+
+
+
+
+.active {
+    text-decoration: underline;
+}
+
+.img__chosen {
+    aspect-ratio: 1/1;
+    
+    object-fit: cover;
+    width: 100%;
+}
+
+
+
+.menu__item {
+    border-radius: 50px;
+    border: solid #333;
+    color: #333;
+    margin: 0 15px;
+    padding: 6px 12px;
+}
+.menu__item:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.home {
+    background-color: #a790e4;
+}
+
+.home__content {
+    background-color: #a790e4;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 12px;
+    padding: 12px;
+}
+
+.shonen {
+    background-color: #d0ffb6;
+}
+
+.shojo {
+    background-color: #ffdae9;}
+
+.about {
+    background-color: #ffb6c1;
+}
+
+.about__content {
+    max-width: 500px;
+    background-color: #ffb6c1;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 12px;
+    padding: 12px;
+}
+
+
+
+.container {
+    margin: auto;
+    max-width: 1200px;
+    overflow: hidden;
+    padding: 10px 20px;
+}
+
+footer {
+    background-color: #333;
+    bottom: 0;
+    color: #fff;
+    padding: 10px 0;
+    position: relative;
+    text-align: center;
+    width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+    main {
+        padding: 6px;
+    }
+    .img {
+        height: 70px;
+        width: 70px;
+    
+    }
+}

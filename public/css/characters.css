@@ -1,0 +1,68 @@
+
+.character__container {
+    align-items: center;
+    display: flex;
+    flex-direction: column-reverse;
+    width: 100%;
+}
+
+.character__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 21px 0;
+}
+
+.character__filtering {
+    align-self: flex-start;
+    display: flex;
+    gap: 21px;
+    width: fit-content;
+    position: sticky;
+    top: 6px;
+    left: 2%;
+    padding: 3px 12px;
+    flex-wrap: wrap;
+}
+
+.char__name {
+    text-transform: capitalize;
+}
+
+.naruto {
+    text-transform: capitalize;
+    color: orange;
+}
+
+.character__child {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 12px;
+    width: min-content;
+}
+
+.char__chosen {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 21px 0;
+    max-width: 500px;
+    padding: 21px;
+    width: 80%;
+}
+
+@media screen and (max-width: 768px) {
+    .char__chosen {
+        width: 90%;
+    }
+    .character__filtering {
+        align-self: flex-start;
+        display: flex;
+        gap: 21px;
+        padding: 3px 12px;
+        flex-wrap: wrap;
+    }
+    
+}

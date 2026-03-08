@@ -1,0 +1,10 @@
+<div class="character__list">
+    <% items.forEach(animeChar => { %>
+        <div class="character__child">
+            <a href="/characters/<%= type %>/<%= animeChar.id %>?anime=<%= selectedAnime %>">
+                <img src="/images/<%= animeChar.image %>" alt="<%= animeChar.name %>" class="img">
+                <h3><%= animeChar.name %></h3>
+            </a>
+        </div>
+    <% }) %>
+</div>
